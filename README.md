@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. The Foundation project continues as [Yeti](https://github.com/foundation/yeti), [Inky](https://github.com/foundation/inky) and [Proton](https://github.com/foundation/proton).
+
 # Supercollider
 
 A fancy documentation generator that can mash up documentation from multiple sources, such as [SassDoc](http://sassdoc.com/) and [JSDoc](http://usejsdoc.org/). Used by the [Foundation](https://github.com/foundation/foundation-sites) family of frameworks.
